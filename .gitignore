@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+settings.json
+*.xlsx
+*.xls
+*.csv
+*.xml
+*.log
+Consolidated Reports/
+
+example_run/
